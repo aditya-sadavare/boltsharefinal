@@ -1,0 +1,5 @@
+{
+  "name": "BoltShare",
+  "description": "Lightning fast, secure peer-to-peer file sharing using WebRTC.",
+  "requestFramePermissions": []
+}
